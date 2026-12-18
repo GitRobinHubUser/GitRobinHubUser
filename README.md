@@ -32,7 +32,7 @@ Soy Tecnólogo en Construcción de Software, interesado en el desarrollo de solu
 
 ### Contacto
 
-- **LinkedIn:** https://www.linkedin.com/in/-53a267452
+- **LinkedIn: https://www.linkedin.com/in/fab-ald/
 - **Ubicación:** Bogotá D. C., Colombia.
 
 Estoy abierto a conectar con profesionales del sector tecnológico, compartir conocimientos y conocer nuevas oportunidades de crecimiento profesional.
